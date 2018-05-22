@@ -12,8 +12,8 @@ Segunda sprint
 
 **Papéis**:
 
-    * Scrum Master: Jonatas Junior
-    * Product Owner: João Paulo
+* Scrum Master: Jonatas Junior
+* Product Owner: João Paulo
 
 ## Planejamento das Histórias
 1. Adicionar pet
