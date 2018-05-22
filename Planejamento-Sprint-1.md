@@ -12,8 +12,8 @@ Primeira sprint realizada pelo grupo.
 **Pontos planejados**: 15 pontos
 
 **Papéis**:
-    * Scrum Master: Luísa Sinzker
-    * Product Owner: Juliana Hosoume
+* Scrum Master: Luísa Sinzker
+* Product Owner: Juliana Hosoume
 
 ## Planejamento das Histórias
 1. Cadastro de Usuário
