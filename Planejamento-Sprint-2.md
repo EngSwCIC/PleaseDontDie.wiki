@@ -11,6 +11,7 @@ Segunda sprint
 **Pontos planejados**: 7 pontos
 
 **Papéis**:
+
     * Scrum Master: Jonatas Junior
     * Product Owner: João Paulo
 
