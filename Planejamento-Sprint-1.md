@@ -3,6 +3,7 @@ Primeira sprint realizada pelo grupo.
 ## Users, groups and home page
 
 **Data de início**: 25 de abril de 2018
+
 **Data de Término**: 9 de maio de 2018
 
 **Duração**: 15 dias
