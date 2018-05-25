@@ -3,3 +3,7 @@
 | ---   |             --- |     --- |
 | Projeto minimamente funcional | Problemas com os testes      | Buscar testes mais expressivos |
 | Maior engajamento do grupo como um todo |
+
+
+## Burndown
+![Burndown report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/Burndown_report_sprint2.png)
