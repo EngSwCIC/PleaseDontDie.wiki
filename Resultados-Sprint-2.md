@@ -6,4 +6,4 @@
 
 
 ## Burndown
-![Burndown report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/print2.png)
+![Burndown report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/sprint2.png)
