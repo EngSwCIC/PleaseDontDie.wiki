@@ -15,7 +15,7 @@ Segunda sprint
 * Scrum Master: Juliana Hosoume
 * Product Owner: Luisa Sinzker
 
-## Dívidas Técninas
+## Dívidas Técnicas
 
 * Verificar pleno funcionamento de inserção de usuários no grupo
 * Adicionar cuidados a cada um dos pets
