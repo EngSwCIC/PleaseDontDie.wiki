@@ -7,3 +7,6 @@
 
 ## Burndown
 ![Burndown report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/sprint2.png)
+
+## Velocity
+![Velocity report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/velsp2.png)
