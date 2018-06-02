@@ -8,7 +8,7 @@ Segunda sprint
 
 **Membros presentes**: Todos
 
-**Pontos planejados**: ?
+**Pontos planejados**: 8
 
 **Papéis**:
 
@@ -22,6 +22,11 @@ Segunda sprint
 
 ## Planejamento das Histórias
 
-
-
-
+| História | Pontuação | Responsável |
+| --- | --- | --- |
+| **História Técnica: Inclusão e Revisão de testes** | 3 | ? |
+| **Adicionar tarefas/lembretes para os usuarios em relação aos pets** | 1 | ? |
+| **Criar, editar e remover espécies** | 1 | ? |
+| **Criar, editar e remover necessidades** | 1 | ? |
+| **Listar espécies** | 1 | ? |
+| **Listar necessidades de uma espécie**| 1 | ? |
