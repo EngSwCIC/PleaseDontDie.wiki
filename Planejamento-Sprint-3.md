@@ -24,9 +24,9 @@ Segunda sprint
 
 | História | Pontuação | Responsável |
 | --- | --- | --- |
-| **História Técnica: Inclusão e Revisão de testes** | 3 | ? |
+| **História Técnica: Inclusão e Revisão de testes** | 3 | Todos |
 | **Adicionar tarefas/lembretes para os usuarios em relação aos pets** | 1 | ? |
 | **Criar, editar e remover espécies** | 1 | ? |
-| **Criar, editar e remover necessidades** | 1 | ? |
+| **Criar, editar e remover necessidades** | 1 | Felipe |
 | **Listar espécies** | 1 | ? |
 | **Listar necessidades de uma espécie**| 1 | ? |
