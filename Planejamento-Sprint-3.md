@@ -30,3 +30,4 @@ Segunda sprint
 | **Criar, editar e remover necessidades** | 1 | Felipe |
 | **Listar espécies** | 1 | ? |
 | **Listar necessidades de uma espécie**| 1 | ? |
+| **Afazeres de um Pet**| 3 | Luisa |
