@@ -26,8 +26,8 @@ Segunda sprint
 | --- | --- | --- |
 | **História Técnica: Inclusão e Revisão de testes** | 3 | Todos |
 | **Adicionar tarefas/lembretes para os usuarios em relação aos pets** | 1 | ? |
-| **Criar, editar e remover espécies** | 1 | ? |
-| **Criar, editar e remover necessidades** | 1 | Felipe |
-| **Listar espécies** | 1 | ? |
-| **Listar necessidades de uma espécie**| 1 | ? |
-| **Dívida Técnica: Afazeres de um Pet**| 3 | Luisa |
+| **Criar, editar e remover espécies** | 1 | Luisa e Juliana |
+| **Criar, editar e remover necessidades** | 1 | Luisa |
+| **Listar espécies** | 1 | Luisa |
+| **Listar necessidades de uma espécie**| 1 | Luisa |
+| **Dívida Técnica: Afazeres de um Pet**| 3 | Luisa e Juliana |
