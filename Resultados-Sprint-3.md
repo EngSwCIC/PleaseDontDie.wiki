@@ -5,10 +5,7 @@
 
 
 ## Burndown
-![Burndown report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/sprint2.png)
+![Burndown report Sprint 3](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/sprint3.png)
 
 ## Velocity
-![Velocity report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/velsp2.png)
-
-## Commits
-![Commits report Sprint 2](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/commits.png)
+![Velocity report Sprint 3](https://github.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/velsp3.png)
