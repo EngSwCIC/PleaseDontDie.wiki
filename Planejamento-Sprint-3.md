@@ -1,4 +1,4 @@
-Segunda sprint
+Terceira sprint
 
 **Data de início**: 23 de maio de 2018
 
