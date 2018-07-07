@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/coverage.jpg)
+![](https://raw.githubusercontent.com/EngSwCIC/PleaseDontDie/blob/wiki/app/assets/images/coverage.png)
