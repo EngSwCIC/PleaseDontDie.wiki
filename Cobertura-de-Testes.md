@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EngSwCIC/PleaseDontDie/feature/home/app/assets/images/coverage.jpg)
