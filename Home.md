@@ -8,9 +8,7 @@ Faça uma conta e crie um grupo familiar, adicione membros e pets ao seu grupo.
 Seu pet também tem um perfil! Adicione uma foto e biografia ao seu pet. O catálogo de atividades de cada bichinho é salvo, dessa forma datas de atividades como última vacinação, vermifugação e remédio anti-pulga são salvas no perfil deles.
 
 ## Os desenvolvedores
+* [Caio Souza](https://github.com/caioss)
 * [Juliana Hosoume](https://github.com/jhosoume)
-* [Jonatas Gomes](https://github.com/jonataasgoomes)
-* [Luisa Sinzker Fantin](https://github.com/LSinzker)
-* [Felipe Augusto Rodrigues Brandão](https://github.com/ShakaWaka)
-* [João Paulo](https://github.com/joaopaulotc)
-
+* [Jonathan Almeida](https://github.com/jonyddev)
+* [Tiago]()
